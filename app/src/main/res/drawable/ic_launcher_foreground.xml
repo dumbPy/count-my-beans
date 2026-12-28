@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Ledger Card -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M28,24h52c4.4,0 8,3.6 8,8v44c0,4.4 -3.6,8 -8,8H28c-4.4,0 -8,-3.6 -8,-8V32c0,-4.4 3.6,-8 8,-8z"/>
+    <!-- Ledger Bookmark accent -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M34,24v20l6,-4 6,4V24z"/>
+    <!-- Plain text ledger lines -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M50,34h22v4H50zM50,44h18v4H50z"/>
+    <path
+        android:fillColor="#4ADE80"
+        android:pathData="M32,56h24v4H32zM62,56h14v4H62zM32,66h18v4H32zM56,66h20v4H56z"/>
+</vector>
